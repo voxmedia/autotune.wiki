@@ -11,9 +11,7 @@ This is essentially a duplicate of the blueprint, but leverages additional pym l
 The content of the preview needs to be updatable via javascript. It's better if most of the blueprint is written in front-end javascript, but not entirely necessary. It's good to keep the live preview aspect in mind when creating new blueprints in order to minimize repetition between code for the preview and code for the final version.
 
 ### 2. Add `preview.html.erb`
-You'll need to add `preview.html.erb` (e.g. [`/source/preview.html.erb`](https://github.com/voxmedia/autotune-wtfengine/blob/master/source/preview.html.erb))
-
-I'd add that you just need to add the pymChild.onmessage stuff to your preview.html either in a script tag or in a separate js file that is loaded only by preview.html
+You'll need to add `preview.html.erb` (e.g. [`/source/preview.html.erb`](https://github.com/voxmedia/autotune-wtfengine/blob/master/source/preview.html.erb)) If the blueprint is enabled with live preview, Autotune will be looking for this file.
 
 This file should be a near duplicate of `index.html.erb`, but should include the additional javascript needed for live preview or reference a javascript file that contains this additional code.
 
