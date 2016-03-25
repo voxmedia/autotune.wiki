@@ -12,17 +12,27 @@ Repo: `
 
 ### Charts
 
+[Example](http://philly.curbed.com/2016/3/3/11152758/philly-ranked-7th-for-biking-walking-to-work)
+
 ### Filter Charts
 
 ### Flowcharts
 
+[Example](http://www.vox.com/culture/2015/11/25/9795712/movie-recommendations-streaming-thanksgiving)
+
 ### Personality Quiz
+
+[Example](http://www.racked.com/2016/2/22/11094060/rihanna-work-video-friends#racked-rihanna-work-video-quiz__graphic)
 
 ### Quiz
 
 ### Sortable Table
 
+[Example](http://www.eater.com/2015/11/5/9676024/presidential-campaign-food-chick-fil-a-dunkin-donuts)
+
 ### Timeline
+
+[Example](http://www.theverge.com/2016/2/21/11063982/zelda-30th-anniversary-nintendo-history-link-smash-bros)
 
 ## Private to Vox Media/no release planned
 
