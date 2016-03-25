@@ -2,7 +2,11 @@
 
 ### Randomizer
 
+Repo: `
+
 ### Image Slider
+
+[Example](http://www.vox.com/2014/12/29/7460557/urban-freeway-slider-maps)
 
 ## Private to Vox Media/public release planned
 
