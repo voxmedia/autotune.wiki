@@ -12,7 +12,17 @@ Repo: `
 
 ### Charts
 
-[Example](http://philly.curbed.com/2016/3/3/11152758/philly-ranked-7th-for-biking-walking-to-work)
+
+
+#### When should I use this?
+* When you have data heavy stories that could benefit from a visual representation
+* When you need to show relationships between numbers
+  * Relationship between data series
+  * Relationship between data and time
+
+#### Examples
+* [Most Worn Designers On The Oscars Red Carpet](http://www.racked.com/2016/2/25/11109990/red-carpet-designers-sales-effect) (Racked)
+* [Commutes in Philadelphia](http://philly.curbed.com/2016/3/3/11152758/philly-ranked-7th-for-biking-walking-to-work) (Curbed)
 
 ### Filter Charts
 
