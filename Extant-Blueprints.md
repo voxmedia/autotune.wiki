@@ -1,6 +1,6 @@
-## Publicly available
+##### Publicly available
 
-### Randomizer
+## Randomizer
 
 #### When should I use this?
 
@@ -17,7 +17,7 @@
 * [Russell Wilson compliment generator](http://www.sbnation.com/2016/1/28/10861178/russell-wilson-ciara-compliment-generator) (SBNation)
 * [Verby Noun Game Name Generator](https://apps.voxmedia.com/at/polygon-verby-noun/) (Polygon)
 
-### Image Slider
+## Image Slider
 
 #### When should I use this?
 
@@ -34,9 +34,9 @@
 * [Urban Freeways](http://www.vox.com/2014/12/29/7460557/urban-freeway-slider-maps) (Vox)
 * [Blizzard versus after blizzard](https://apps.voxmedia.com/at/generic-during-blizzard-vs-after/)
 
-## Private to Vox Media/public release planned
+##### Private to Vox Media/public release planned
 
-### Charts
+## Charts
 
 #### When should I use this?
 * When you have data heavy stories that could benefit from a visual representation
@@ -48,7 +48,7 @@
 * [Most Worn Designers On The Oscars Red Carpet](http://www.racked.com/2016/2/25/11109990/red-carpet-designers-sales-effect) (Racked)
 * [Commutes in Philadelphia](http://philly.curbed.com/2016/3/3/11152758/philly-ranked-7th-for-biking-walking-to-work) (Curbed)
 
-### Filter Charts
+## Filter Charts
 
 #### When should I use this?
 
@@ -65,7 +65,7 @@
 * [Employee Diversity at Airbnb](http://www.theverge.com/2015/1/20/7856467/airbnb-diversity-report-gender-race-interactive-chart) (The Verge)
 * [The New Class of the Motion Picture Academy](http://www.vox.com/2015/2/17/8045573/oscars-2015-diversity) (Vox)
 
-### Flowcharts
+## Flowcharts
 
 #### When should I use this?
 
@@ -85,7 +85,7 @@
 * [You are a Hollywood executive. What series do you reboot next?](http://www.theverge.com/2015/11/1/9646292/you-are-a-hollywood-executive-choose-your-own-adventure) (The Verge)
 * [Movie recommendations: figure out what to see](http://www.vox.com/culture/2015/11/25/9795712/movie-recommendations-streaming-thanksgiving) (Vox)
 
-### Personality Quiz
+## Personality Quiz
 
 #### When should I use this?
 
@@ -107,7 +107,7 @@
 * [Which holiday movie cliché are you?](http://www.vox.com/2015/12/16/10242242/holiday-movie-cliche-personality-quiz) (Vox)
 * [Quiz! How Many People Can You Name in Rihanna’s ‘Work’ Video?](http://www.racked.com/2016/2/22/11094060/rihanna-work-video-friends#racked-rihanna-work-video-quiz__graphic)
 
-### Quiz
+## Quiz
 
 #### When should I use this?
 
@@ -126,7 +126,7 @@
 * [How Many People Can You Name In Rihanna's 'Work' Video?](https://apps.voxmedia.com/at/racked-rihanna-work-video-quiz/) (Racked)
 * [Real or Fake Bowl Sponsor?](https://apps.voxmedia.com/at/sbnation-real-or-fake-bowl-sponsor/) (SBNation)
 
-### Sortable Table
+## Sortable Table
 
 #### When should I use this?
 
@@ -145,7 +145,7 @@
 * [What the 2016 Presidential Candidates Are Spending on Food](http://www.eater.com/2015/11/5/9676024/presidential-campaign-food-chick-fil-a-dunkin-donuts) (Eater)
 * [Xbox One backward compatibility](https://apps.voxmedia.com/at/polygon-xbox-one-backward-compatibility/) (Polygon)
 
-### Timeline
+## Timeline
 
 #### When should I use this?
 
@@ -162,9 +162,7 @@
 * [A timeline of Pokémon's most memorable releases over the last 20 years](http://www.polygon.com/pokemon/2016/2/26/11120098/pokemon-games-list-history-timeline-release-dates) (Polygon)
 * [30 years of Zelda: a timeline of the legend so far](http://www.theverge.com/2016/2/21/11063982/zelda-30th-anniversary-nintendo-history-link-smash-bros) (The Verge)
 
-## Private to Vox Media/no release planned
-
-### Choropleth map
+## Choropleth map
 
 #### Examples
 
