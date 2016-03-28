@@ -1,6 +1,6 @@
-##### Publicly available
+## [Randomizer](https://github.com/voxmedia/autotune-wtfengine)
 
-## Randomizer
+Add to autotune: `https://github.com/voxmedia/autotune-wtfengine.git`
 
 #### When should I use this?
 
@@ -17,7 +17,9 @@
 * [Russell Wilson compliment generator](http://www.sbnation.com/2016/1/28/10861178/russell-wilson-ciara-compliment-generator) (SBNation)
 * [Verby Noun Game Name Generator](https://apps.voxmedia.com/at/polygon-verby-noun/) (Polygon)
 
-## Image Slider
+## [Image Slider](https://github.com/voxmedia/autotune-image-slider)
+
+Add to autotune: `https://github.com/voxmedia/autotune-image-slider.git`
 
 #### When should I use this?
 
@@ -33,8 +35,6 @@
 
 * [Urban Freeways](http://www.vox.com/2014/12/29/7460557/urban-freeway-slider-maps) (Vox)
 * [Blizzard versus after blizzard](https://apps.voxmedia.com/at/generic-during-blizzard-vs-after/)
-
-##### Private to Vox Media/public release planned
 
 ## Charts
 
