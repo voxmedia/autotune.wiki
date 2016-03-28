@@ -2,6 +2,21 @@
 
 ### Randomizer
 
+#### When should I use this?
+
+* Should be used as a fun addition that builds on existing content
+* You want the user to engage more with the story
+
+#### Best practices
+
+* Make sure the sentences make grammatical sense in all cases 
+
+#### Examples
+
+* [Name your own Ferrari with our handy generator](http://www.theverge.com/2016/2/8/10937712/ferrari-car-name-generator) (The Verge)
+* [Russell Wilson compliment generator](http://www.sbnation.com/2016/1/28/10861178/russell-wilson-ciara-compliment-generator) (SBNation)
+* [Verby Noun Game Name Generator](https://apps.voxmedia.com/at/polygon-verby-noun/) (Polygon)
+
 ### Image Slider
 
 #### When should I use this?
