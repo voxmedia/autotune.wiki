@@ -38,6 +38,8 @@ Add to autotune: `https://github.com/voxmedia/autotune-image-slider.git`
 
 ## Charts
 
+Coming soon!
+
 #### When should I use this?
 * When you have data heavy stories that could benefit from a visual representation
 * When you need to show relationships between numbers
@@ -49,6 +51,8 @@ Add to autotune: `https://github.com/voxmedia/autotune-image-slider.git`
 * [Commutes in Philadelphia](http://philly.curbed.com/2016/3/3/11152758/philly-ranked-7th-for-biking-walking-to-work) (Curbed)
 
 ## Filter Charts
+
+Coming soon!
 
 #### When should I use this?
 
@@ -66,6 +70,8 @@ Add to autotune: `https://github.com/voxmedia/autotune-image-slider.git`
 * [The New Class of the Motion Picture Academy](http://www.vox.com/2015/2/17/8045573/oscars-2015-diversity) (Vox)
 
 ## Flowcharts
+
+Coming soon!
 
 #### When should I use this?
 
@@ -86,6 +92,8 @@ Add to autotune: `https://github.com/voxmedia/autotune-image-slider.git`
 * [Movie recommendations: figure out what to see](http://www.vox.com/culture/2015/11/25/9795712/movie-recommendations-streaming-thanksgiving) (Vox)
 
 ## Personality Quiz
+
+Coming soon!
 
 #### When should I use this?
 
@@ -109,6 +117,8 @@ Add to autotune: `https://github.com/voxmedia/autotune-image-slider.git`
 
 ## Quiz
 
+Coming soon!
+
 #### When should I use this?
 
 * Should be used as a fun addition that builds on existing content
@@ -127,6 +137,8 @@ Add to autotune: `https://github.com/voxmedia/autotune-image-slider.git`
 * [Real or Fake Bowl Sponsor?](https://apps.voxmedia.com/at/sbnation-real-or-fake-bowl-sponsor/) (SBNation)
 
 ## Sortable Table
+
+Coming soon!
 
 #### When should I use this?
 
@@ -147,6 +159,8 @@ Add to autotune: `https://github.com/voxmedia/autotune-image-slider.git`
 
 ## Timeline
 
+Coming soon!
+
 #### When should I use this?
 
 * Timelines are great for structuring chronologically oriented content. They’re great for adding deeper dives to stories and for laying out content in a precise and easy to follow manner.
@@ -163,6 +177,8 @@ Add to autotune: `https://github.com/voxmedia/autotune-image-slider.git`
 * [30 years of Zelda: a timeline of the legend so far](http://www.theverge.com/2016/2/21/11063982/zelda-30th-anniversary-nintendo-history-link-smash-bros) (The Verge)
 
 ## Choropleth map
+
+Coming soon!
 
 #### Examples
 
