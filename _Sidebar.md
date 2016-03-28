@@ -10,7 +10,7 @@
   * [[Creating a new blueprint| How-to-create-a-blueprint]]
   * [[Converting a project into a blueprint| Converting-an-existing-project-to-a-blueprint]]
   * [[Example blueprints|Example-blueprints]]
-  * [[All blueprints|blueprints]]
+  * [[All blueprints|all-blueprints]]
 * [[Troubleshooting|Troubleshooting]]
 * [[Reporting bugs| Reporting-bugs]]
 * [[Contribution guidelines|Contribution-guidelines]]
