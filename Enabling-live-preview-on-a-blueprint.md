@@ -1,6 +1,6 @@
 _Last updated: 3/17/2016_
 
-This page will guide you through the process of how to enable an existing blueprint to be compatible with Autotune's live preview feature.
+This page will guide you through the process of how to enable an existing Ruby/Middleman blueprint to be compatible with Autotune's live preview feature.
 
 >Prerequisite: Working knowledge of how to create blueprints.
 
