@@ -13,4 +13,5 @@
   * [[All blueprints|all-blueprints]]
 * [[Troubleshooting|Troubleshooting]]
 * [[Reporting bugs| Reporting-bugs]]
+* [[Hacking on Autotune| Hacking-on-Autotune]]
 * [[Contribution guidelines|Contribution-guidelines]]
