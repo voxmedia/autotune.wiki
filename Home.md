@@ -20,4 +20,5 @@ Welcome to the **Autotune** - a centralized management system for your charts, g
   * [[Example blueprints|Example-blueprints]]
 * [[Troubleshooting|Troubleshooting]]
 * [[Reporting bugs| Reporting-bugs]]
+* [[Hacking on Autotune| Hacking-on-Autotune]]
 * [[Contribution guidelines|Contribution-guidelines]]
