@@ -5,13 +5,13 @@ This page will guide you through the process of how to enable an existing bluepr
 >Prerequisite: Working knowledge of how to create blueprints.
 
 ### How it works
-This is essentially a duplicate of the blueprint's main `index.html`, but leverages additional pym listeners and callback functions to push data back and forth between the project instance and the project input data coming from Autotune.
+This is essentially a duplicate of the blueprint's main `index.html`, but leverages additional `pym.js` listeners and callback functions to push data back and forth between the project instance and the project input data coming from Autotune.
 
 ### 1. Javascript refactor
 The content of the preview needs to be updatable via javascript. It's better if most of the blueprint is written in front-end javascript, but not entirely necessary. It's good to keep the live preview aspect in mind when creating new blueprints in order to minimize repetition between code for the preview and code for the final version.
 
 ### 2. Add a `preview/index.html` to your blueprint output files
-Your blueprint will need to generate a new output file `preview/index.html`. This file will be loaded via pym.js into the project editing interface. This file should be a near duplicate of your main `index.html`, but should include the additional javascript needed to communicate with Autotune via pym.js and update the page.
+Your blueprint will need to generate a new output file `preview/index.html`. This file will be loaded via `pym.js` into the project editing interface. This file should be a near duplicate of your main `index.html`, but should include the additional javascript needed to communicate with Autotune via `pym.js` and update the page.
 
 The additional aforementioned javascript needs to include a way for the updated data to be passed to the preview. For example:
 
