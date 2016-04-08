@@ -15,7 +15,7 @@ Your blueprint will need to generate a new output file `preview/index.html`. Thi
 
 The additional aforementioned javascript needs to include a way for the updated data to be passed to the preview. For example:
 
-```
+```html
 <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/pym/0.4.5/pym.min.js"></script>
 <script>
 pymChild = pymChild || new pym.Child();
