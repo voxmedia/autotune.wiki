@@ -1,40 +1,40 @@
-_Last updated: 1/8/2016_
+_Last updated: 4/8/2016_
 
 This page will guide you through the process of how to enable an existing blueprint to be compatible with Autotune's live preview feature.
 
 >Prerequisite: Working knowledge of how to create blueprints.
 
 ### How it works
-This is essentially a duplicate of the blueprint, but leverages additional pym listeners and callback functions to push data back and forth between the project instance and the project input data coming from Autotune.
+This is essentially a duplicate of the blueprint's main `index.html`, but leverages additional `pym.js` listeners and callback functions to push data back and forth between the project instance and the project input data coming from Autotune.
 
 ### 1. Javascript refactor
-The blueprint must be written entirely in javascript - or there must at least be a version of the blueprint that is solely in javascript (see edit_project.js below). Depending on how the blueprint was originally written, this may require a decent bit of retrofitting.
+The content of the preview needs to be updatable via javascript. It's better if most of the blueprint is written in front-end javascript, but not entirely necessary. It's good to keep the live preview aspect in mind when creating new blueprints in order to minimize repetition between code for the preview and code for the final version.
 
-### 2. Add files
-You'll need to add these two files:
-- `edit_project.js` (e.g. [`/source/javascripts/edit_project.js`](https://github.com/voxmedia/autotune-wtfengine/blob/master/source/javascripts/edit_project.js))
-- `preview.html.erb` (e.g. [`/source/preview.html.erb`](https://github.com/voxmedia/autotune-wtfengine/blob/master/source/preview.html.erb))
+### 2. Add a `preview/index.html` to your blueprint output files
+Your blueprint will need to generate a new output file `preview/index.html`. This file will be loaded via `pym.js` into the project editing interface. This file should be a near duplicate of your main `index.html`, but should include the additional javascript needed to communicate with Autotune via `pym.js` and update the page.
 
- ####edit_project.js
-This should be a copy of the master javascript file referenced in the blueprint's `index.html.erb`, but also needs to include any additional javascript needed for interacting with Autotune's live preview capabilities. This version of the blueprint must:
- - send a message to Autotune when its ready
-   - Autotune will only send data to the project once it receives a pym message saying that the project is ready to accept the data, `pymChild.sendMessage('childLoaded', 'ready');`. Here's [an example](https://github.com/voxmedia/autotune-wtfengine/blob/master/source/javascripts/edit_project.js#L87) of this in practice.
- - be able to accept messages that it receives from Autotune
-   - The blueprint should include a pym listener that is waiting to hear back from Autotune about updated data.
+The additional aforementioned javascript needs to include a way for the updated data to be passed to the preview. For example:
 
-      ```
-       pymChild.onMessage('updateData', function(data) {
-         data = JSON.parse(data);
-         loadGraphic(data);
-       })
-      ```
-      You can see an example of this [here](https://github.com/voxmedia/autotune-wtfengine/blob/master/source/javascripts/edit_project.js#L75-L79).
- - include any changes necessary to re-render or update the preview so that it displays the most current data to the user
-   - It's up to you how you want to do this. Potential options include deleting elements from the page and basically starting afresh every time the user makes a change, detecting what has changed and choosing to only update those specific elements, etc.
- 
+```html
+<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/pym/0.4.5/pym.min.js"></script>
+<script>
+pymChild = pymChild || new pym.Child();
+pymChild.onMessage('updateData', function(data) {
+  data = JSON.parse(data);
+  window.functionName.reload(data);
+});
+</script>
+```
 
- ####preview.html.erb
-This file should be a near duplicate of `index.html.erb`, but should [reference `edit_project.js`](https://github.com/voxmedia/autotune-wtfengine/blob/master/source/preview.html.erb#L21) (that has all of the extra goodies) instead of the master javascript file referenced in the blueprint's `index.html.erb`.
+Autotune will wait until the preview is completely loaded (on `window.load`) before sending the data. So you need to make sure the `onMessage` callback is registered before the page is finished loading. The best way to insure this is to put the example code above in the `<head>` tag.
+
+**In Ruby Middleman blueprints**
+
+You'll need to add `preview.html.erb` (e.g. [`/source/preview.html.erb`](https://github.com/voxmedia/autotune-wtfengine/blob/master/source/preview.html.erb)). When the blueprint is built, Middleman will output this file to `preview/index.html` where Autotune will load it.
+
+This file should be a near duplicate of `index.html.erb`, but should include the additional javascript needed for live preview or reference a javascript file that contains this additional code.
+
+When using Vox Media's Middleman rig, you should put your `pymChild.onMessage` at the top of your `preview.html.erb` file. The `pym.js` script will already be loaded and initialized for you.
 
 ### 3. Update `autotune-config.json`
 Two key value pairs need to be added to the blueprint's [`autotune-config.json`](https://github.com/voxmedia/autotune-wtfengine/blob/master/autotune-config.json#L5-L6) file in order for Autotune to recognize it as a live previewable blueprint.

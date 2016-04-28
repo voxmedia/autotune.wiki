@@ -11,6 +11,8 @@
   * [[Creating a new blueprint| How-to-create-a-blueprint]]
   * [[Converting a project into a blueprint| Converting-an-existing-project-to-a-blueprint]]
   * [[Example blueprints|Example-blueprints]]
+  * [[All blueprints|all-blueprints]]
 * [[Troubleshooting|Troubleshooting]]
 * [[Reporting bugs| Reporting-bugs]]
+* [[Hacking on Autotune| Hacking-on-Autotune]]
 * [[Contribution guidelines|Contribution-guidelines]]
