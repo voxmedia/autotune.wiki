@@ -93,8 +93,8 @@ The JSON payload of the response is an array of objects. Each object has the fol
     slug              # Slug of this project
     title             # Title of this project
     built             # True if this project has ever been built successfully
-    preview_url       # Base URL to where the project is published
-    publish_url       # Base URL where the preview lives
+    preview_url       # Base URL where the preview lives
+    publish_url       # Base URL to where the project is published
     type              # Type of project: graphic or app
     screenshot_sm_url # Complete url to a small breakpoint screenshot
     screenshot_lg_url # Complete url to a large breakpoint screenshot
