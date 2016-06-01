@@ -47,7 +47,7 @@ Autotune.configuration.verify_authorization_header = lambda do |auth_header|
     uid = /uid="?(\d+)"?/.match(auth_header)[1]
 
     auth = Autotune::Authorization.find_by_uid(uid)
-    return auth.user if auth.present? && a.credentials['token'] == token
+    return auth.user if auth.present? && auth.credentials['token'] == token
   end
   return nil
 end
@@ -83,7 +83,8 @@ Return a list of projects, sorted reverse chronologically by last update time.
       &blueprint=quiz    # return projects that are using this blueprint (slug of blueprint)
       &pub_status=draft  # return only draft or only published projects (draft or published)
       &search=foo        # return projects with names and/or authors matching this string
-
+      &group=vox        # return projects that belong to a particular group (slug of group)
+      
 **Response format**
 
 The JSON payload of the response is an array of objects. Each object has the following attributes:
