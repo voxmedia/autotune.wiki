@@ -2,7 +2,7 @@
 
 ***
 
-Welcome to the **Autotune** - a centralized management system for your charts, graphics, quizzes and other tools, brought to you by the Editorial Products team at Vox Media. Feedback can be submitted [here](https://docs.google.com/a/voxmedia.com/forms/d/1FZGfxov-3BcclKUMa0LkpaYL_4SOmCGGvuATBgNbzdg/viewform). 
+Welcome to **Autotune** - a centralized management system for your charts, graphics, quizzes and other tools, brought to you by the Editorial Products team at Vox Media. Feedback can be submitted [here](https://docs.google.com/a/voxmedia.com/forms/d/1FZGfxov-3BcclKUMa0LkpaYL_4SOmCGGvuATBgNbzdg/viewform). 
 
 
 ***
