@@ -89,27 +89,32 @@ Return a list of projects, sorted reverse chronologically by last update time.
 
 The JSON payload of the response is an array of objects. Each object has the following attributes:
 
-    status            # Project status: new, built, building, updating, broken
-    id                # ID of this project
-    slug              # Slug of this project
-    title             # Title of this project
-    built             # True if this project has ever been built successfully
-    preview_url       # Base URL where the preview lives
-    publish_url       # Base URL to where the project is published
-    type              # Type of project: graphic or app
-    screenshot_sm_url # Complete url to a small breakpoint screenshot
-    screenshot_lg_url # Complete url to a large breakpoint screenshot
-    screenshot_md_url # Complete url to a medium breakpoint screenshot
-    blueprint_id      # ID of the blueprint used by this project
-    blueprint_title   # Full title of the blueprint used by this project
-    blueprint_version # Version of the blueprint that project is locked to
-    theme             # Slug of the theme
-    created_by        # Full name of the user who created this
-    user_id           # ID of the user who created this
-    created_at        # When this project was created
-    updated_at        # When this project was last changed
-    published_at      # When this project was published
-    data_updated_at   # When the form data in this project was last changed
+    status              # Project status: new, built, building, updating, broken
+    id                  # ID of this project
+    slug                # Slug of this project
+    title               # Title of this project
+    built               # True if this project has ever been built successfully
+    preview_url         # Base URL where the preview lives
+    publish_url         # Base URL to where the project is published
+    type                # Type of project: graphic or app
+    screenshot_sm_url   # Complete url to a small breakpoint screenshot
+    screenshot_lg_url   # Complete url to a large breakpoint screenshot
+    screenshot_md_url   # Complete url to a medium breakpoint screenshot
+    screenshot_sm2x_url # Complete url to a small breakpoint HiDPI screenshot
+    screenshot_lg2x_url # Complete url to a large breakpoint HiDPI screenshot
+    screenshot_md2x_url # Complete url to a medium breakpoint HiDPI screenshot
+    blueprint_id        # ID of the blueprint used by this project
+    blueprint_title     # Full title of the blueprint used by this project
+    blueprint_version   # Version of the blueprint that project is locked to
+    theme               # Slug of the theme
+    created_by          # Full name of the user who created this
+    user_id             # ID of the user who created this
+    created_at          # When this project was created
+    updated_at          # When this project was last changed
+    published_at        # When this project was published
+    data_updated_at     # When the form data in this project was last changed
+    embed_html          # HTML embed code
+
 
 #### `GET /projects/<id or slug>`
 Return a project.
@@ -122,7 +127,6 @@ blueprint_config  # Contains all the config data for the blueprint (contents of 
 slug_sans_theme   # Version of the slug with the leading theme name removed
 data              # The data for populating the form
 error_message     # Error message for the user, if available
-embed_html        # HTML embed code
 output            # Shell output from the last build; superuser only
 ```
 
