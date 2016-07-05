@@ -41,7 +41,7 @@ And start a new terminal session.
 With prerequisites installed, install the rails gem (you may have to `sudo`):
 
 ```bash
-gem install rails
+gem install rails -v "< 5"
 ```
 
 Then create a new rails app:
