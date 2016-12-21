@@ -59,6 +59,28 @@ bundle exec foreman start
 
 The site will be running at [http://localhost:3000](http://localhost:3000).
 
+## Issues when running using rvm:
+
+If your build or upgrade jobs fail with an error like
+
+    Could not find 'bundler' (>= 0) among 14 total gem(s)
+
+add the following to config/initializers/autotune.rb:
+
+```ruby
+  if ENV['GEM_PATH']
+    conf.setup_environment['GEM_PATH'] = ENV['GEM_PATH']
+    conf.build_environment['GEM_PATH'] = ENV['GEM_PATH']
+  end
+
+  if ENV['GEM_HOME']
+    conf.setup_environment['GEM_HOME'] = ENV['GEM_HOME']
+    conf.build_environment['GEM_HOME'] = ENV['GEM_HOME']
+  end
+```
+
+Please bear in mind that this might interfere with blueprints that have their own Gemfiles.
+
 ## Next up
 
   * [[Project Deployment | Customizing-deployment]]
